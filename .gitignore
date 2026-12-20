@@ -1,0 +1,4 @@
+__pycache__/
+*.py[cod]
+barbershop_data.json
+barbershop_data.json.bad
